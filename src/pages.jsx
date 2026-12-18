@@ -37,7 +37,7 @@ export function Home({ onPick }) {
           </a>
         </div>
       </div>
-      <img className="scene" src="/images/hero-greenhouse.webp" width="1823" height="692" alt="Gravel path between planted beds and glass greenhouses in warm evening light" />
+      <img className="scene" src="images/hero-greenhouse.webp" width="1823" height="692" alt="Gravel path between planted beds and glass greenhouses in warm evening light" />
       <div className="section">
         <h2>What we do</h2>
         <ServiceGrid onPick={onPick} />

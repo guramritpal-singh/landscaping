@@ -11,7 +11,7 @@ export default function ServiceGrid({ onPick }) {
             <a className="text-link" href="#/quote" onClick={() => onPick(title)}>
               Ask about this →
             </a>
-            <img src={`/images/service-${image}.webp`} width="156" height="77" alt="" loading="lazy" />
+            <img src={`images/service-${image}.webp`} width="156" height="77" alt="" loading="lazy" />
           </div>
         </article>
       ))}

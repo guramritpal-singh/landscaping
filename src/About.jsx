@@ -12,8 +12,8 @@ export default function About({ showLink = false }) {
         )}
       </div>
       <div className="about-images">
-        <img src="/images/about-planting.webp" width="700" height="692" alt="Dense leafy planting beneath a mature tree" loading="lazy" />
-        <img src="/images/about-path.webp" width="700" height="592" alt="Gravel path and raised beds beside a greenhouse" loading="lazy" />
+        <img src="images/about-planting.webp" width="700" height="692" alt="Dense leafy planting beneath a mature tree" loading="lazy" />
+        <img src="images/about-path.webp" width="700" height="592" alt="Gravel path and raised beds beside a greenhouse" loading="lazy" />
       </div>
     </div>
   )
