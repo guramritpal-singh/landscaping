@@ -1,3 +1,4 @@
+export { default as ChatWidget } from './ChatWidget.jsx'
 export { default as About } from './About.jsx'
 export { default as Footer } from './Footer.jsx'
 export { default as Header } from './Header.jsx'

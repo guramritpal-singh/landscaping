@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Footer, Header } from './components'
+import { ChatWidget, Footer, Header } from './components'
 import { business, policies } from './data/business.js'
 import useHashRoute from './hooks/useHashRoute.js'
 import { About, Contact, Home, NotFound, Policy, Projects, Quote, Services } from './pages'
@@ -43,6 +43,7 @@ export default function App() {
         </section>
       </main>
       <Footer />
+      <ChatWidget />
     </>
   )
 }
