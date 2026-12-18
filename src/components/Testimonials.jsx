@@ -1,4 +1,4 @@
-import { testimonials } from './business.js'
+import { testimonials } from '../data/business.js'
 
 export default function Testimonials() {
   return (

@@ -1,5 +1,6 @@
-import { Logo, SocialLinks } from './Art.jsx'
-import { business, links, policies } from './business.js'
+import Logo from './Logo.jsx'
+import SocialLinks from './SocialLinks.jsx'
+import { business, links, policies } from '../data/business.js'
 
 export default function Footer() {
   return (

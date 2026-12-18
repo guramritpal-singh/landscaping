@@ -1,11 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import Footer from './Footer.jsx'
-import Header from './Header.jsx'
-import Projects from './Projects.jsx'
-import QuoteForm from './QuoteForm.jsx'
-import useHashRoute from './useHashRoute.js'
-import { business, policies } from './business.js'
-import { AboutPage, Contact, Home, NotFound, Policy, Services } from './pages.jsx'
+import { Footer, Header } from './components'
+import { business, policies } from './data/business.js'
+import useHashRoute from './hooks/useHashRoute.js'
+import { About, Contact, Home, NotFound, Policy, Projects, Quote, Services } from './pages'
 
 export default function App() {
   const path = useHashRoute()
@@ -14,13 +11,13 @@ export default function App() {
   const previousPath = useRef(path)
 
   const routes = {
-    '/': ['Landscape Design & Care', <Home onPick={setService} />],
-    '/services': ['Services', <Services onPick={setService} />],
+    '/': ['Landscape Design & Care', <Home onPickService={setService} />],
+    '/services': ['Services', <Services onPickService={setService} />],
     '/projects': ['Projects', <Projects />],
-    '/about': ['About', <AboutPage />],
+    '/about': ['About', <About />],
     '/contact': ['Contact', <Contact />],
-    '/quote': ['Get a quote', <QuoteForm initialService={service} />],
-    ...Object.fromEntries(policies.map((p) => [p.path, [p.title, <Policy {...p} />]])),
+    '/quote': ['Get a quote', <Quote initialService={service} />],
+    ...Object.fromEntries(policies.map((policy) => [policy.path, [policy.title, <Policy {...policy} />]])),
   }
   const [title, page] = routes[path] ?? ['Page not found', <NotFound />]
 

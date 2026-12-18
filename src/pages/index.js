@@ -1,0 +1,8 @@
+export { default as About } from './About.jsx'
+export { default as Contact } from './Contact.jsx'
+export { default as Home } from './Home.jsx'
+export { default as NotFound } from './NotFound.jsx'
+export { default as Policy } from './Policy.jsx'
+export { default as Projects } from './Projects.jsx'
+export { default as Quote } from './Quote.jsx'
+export { default as Services } from './Services.jsx'

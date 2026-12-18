@@ -1,4 +1,4 @@
-import { services } from './business.js'
+import { services } from '../data/business.js'
 
 export default function ServiceGrid({ onPick }) {
   return (

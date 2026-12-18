@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Logo } from './Art.jsx'
-import { links } from './business.js'
+import Logo from './Logo.jsx'
+import { links } from '../data/business.js'
 
 export default function Header({ path }) {
   const [open, setOpen] = useState(false)
