@@ -1,1 +1,1 @@
-SPA web app
+SPA web app for business profiles
